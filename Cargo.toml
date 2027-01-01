@@ -1,0 +1,16 @@
+[package]
+name = "twig"
+version = "0.1.0"
+edition = "2024"
+description = "A small Git that reads and writes real .git repositories"
+license = "MIT"
+repository = "https://github.com/connorfurby/twig"
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+flate2 = "1"
+sha1 = "0.10"
+
+[dev-dependencies]
+tempfile = "3"
